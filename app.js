@@ -13,6 +13,10 @@ const statusMap = {
 // BAZA DANYCH KDU Z ORYGINALNYMI IKONAMI
 // ==========================================================================
 const kduDb = {
+  "2027": [
+    { pos: 2, title: "Ustawa z 02.01.2027 r. o ustroju Domeny Krulewskiej", date: "2027-01-02", status: "Ogłoszony", note: "Wchodzi w życie z dniem 03.01.2027 r.", pdfImg: "ustawa_pdf.png", docxImg: "ustawa_docx.png" },
+    { pos: 1, title: "Ustawa z 02.01.2027 r. o podziale terytorialnym Korony Krulestwa Multikont", date: "2027-01-02", status: "Ogłoszony", note: "Wchodzi w życie z dniem 02.01.2027 r.", pdfImg: "ustawa_pdf.png", docxImg: "ustawa_docx.png" }
+  ],
   "2026": [
     { pos: 70, title: "Dekret z 30.12.2026 r. o Krulewskiej Radzie Arystokratów", date: "2026-12-30", status: "Ogłoszony", note: "Wchodzi w życie z dniem pierwszego posiedzenia nowego Senatu Koronnego", pdfImg: "dekret_pdf.png", docxImg: "dekret_docx.png" },
     { pos: 69, title: "Ustawa z 30.12.2026 r. o organizacji i trybie postępowania Senatu Koronnego", date: "2026-12-30", status: "Ogłoszony", note: "Wchodzi w życie z dniem pierwszego posiedzenia nowego Senatu Koronnego", pdfImg: "ustawa_pdf.png", docxImg: "ustawa_docx.png" },
@@ -33,7 +37,7 @@ const kduDb = {
     { pos: 54, title: "Ustawa z 23.10.2026 r. o Koronnym Banku Centralnym", date: "2026-10-25", status: "Obowiązujący", note: "Znowelizowany przez Kr. Dz. U. z 2026 r. poz. 67 (od pierwszego posiedzenia nowego Senatu)", pdfImg: "ustawa_pdf.png", docxImg: "ustawa_docx.png" },
     { pos: 53, title: "Dekret z 24.10.2026 r. o prawie wyborczym", date: "2026-10-24", status: "Obowiązujący", note: "Znowelizowany przez Kr. Dz. U. z 2026 r. poz. 66", pdfImg: "dekret_pdf.png", docxImg: "dekret_docx.png" },
     { pos: 52, title: "Dekret z 10.10.2026 r. o Gwardii Krula", date: "2026-10-10", status: "Obowiązujący", note: "Znowelizowany przez Kr. Dz. U. z 2026 r. poz. 66 (od pierwszego posiedzenia nowego Senatu)", pdfImg: "dekret_pdf.png", docxImg: "dekret_docx.png" },
-    { pos: 51, title: "Ustawa z 17.03.2025 r. o samorządzie prowincji (znowelizowana)", date: "2026-09-17", status: "Obowiązujący", note: "Znowelizowany przez Kr. Dz. U. z 2026 r. poz. 67 (od pierwszego posiedzenia nowego Senatu); Znowelizowany przez Kr. Dz. U. z 2026 r. poz. 58", pdfImg: "ustawa_pdf.png", docxImg: "ustawa_docx.png" },
+    { pos: 51, title: "Ustawa z 17.03.2025 r. o samorządzie prowincji (znowelizowana)", date: "2026-09-17", status: "Obowiązujący", note: "Znowelizowany przez Kr. Dz. U. z 2027 r. poz. 1 (od 02.01.2027 r.); Znowelizowany przez Kr. Dz. U. z 2026 r. poz. 67 (od pierwszego posiedzenia nowego Senatu); Znowelizowany przez Kr. Dz. U. z 2026 r. poz. 58", pdfImg: "ustawa_pdf.png", docxImg: "ustawa_docx.png" },
     { pos: 50, title: "Dekret z 16.09.2026 r. o publikatorach koronnych", date: "2026-09-16", status: "Akt utracił moc", note: "Utracił moc 28.10.2026 r. na mocy dekretu Kr. Dz. U. z 2026 r. poz. 56.", pdfImg: "dekret_pdf.png", docxImg: "dekret_docx.png" },
     { pos: 49, title: "Dekret z 24.02.2026 r. o organizacji arystokracji (znowelizowany)", date: "2026-09-11", status: "Obowiązujący", note: "Znowelizowany przez Kr. Dz. U. z 2026 r. poz. 66 (od pierwszego posiedzenia nowego Senatu)", pdfImg: "dekret_pdf.png", docxImg: "dekret_docx.png" },
     { pos: 48, title: "Ustawa z 26.08.2026 r. o szkolnictwie wyższym i nauce", date: "2026-08-26", status: "Obowiązujący", note: "Znowelizowany przez Kr. Dz. U. z 2026 r. poz. 58", pdfImg: "ustawa_pdf.png", docxImg: "ustawa_docx.png" },
@@ -50,7 +54,7 @@ const kduDb = {
     { pos: 37, title: "Ustawa z 02.08.2026 r. o Centralnym Rejestrze Adresów Elektronicznych", date: "2026-08-02", status: "Obowiązujący", note: "Znowelizowany przez Kr. Dz. U. z 2026 r. poz. 58", pdfImg: "ustawa_pdf.png", docxImg: "ustawa_docx.png" },
     { pos: 36, title: "Ustawa z 31.05.2026 r. Koronny Kodeks Handlu Międzyregionalnego (znowelizowana)", date: "2026-08-02", status: "Obowiązujący", note: "Znowelizowany przez Kr. Dz. U. z 2026 r. poz. 58", pdfImg: "ustawa_pdf.png", docxImg: "ustawa_docx.png" },
     { pos: 35, title: "Ustawa z 17.03.2025 r. o samorządzie prowincji (znowelizowana)", date: "2026-07-21", status: "Znowelizowany", note: "Znowelizowany przez Kr. Dz. U. z 2026 r. poz. 51", pdfImg: "ustawa_pdf.png", docxImg: "ustawa_docx.png" },
-    { pos: 34, title: "Ustawa z 15.03.2025 r. o samorządzie gminy (znowelizowana)", date: "2026-07-21", status: "Obowiązujący", note: "Znowelizowany przez Kr. Dz. U. z 2026 r. poz. 67 (od pierwszego posiedzenia nowego Senatu); Znowelizowany przez Kr. Dz. U. z 2026 r. poz. 58", pdfImg: "ustawa_pdf.png", docxImg: "ustawa_docx.png" },
+    { pos: 34, title: "Ustawa z 15.03.2025 r. o samorządzie gminy (znowelizowana)", date: "2026-07-21", status: "Obowiązujący", note: "Znowelizowany przez Kr. Dz. U. z 2027 r. poz. 1 (od 02.01.2027 r.); Znowelizowany przez Kr. Dz. U. z 2026 r. poz. 67 (od pierwszego posiedzenia nowego Senatu); Znowelizowany przez Kr. Dz. U. z 2026 r. poz. 58", pdfImg: "ustawa_pdf.png", docxImg: "ustawa_docx.png" },
     { pos: 33, title: "Ustawa z 19.07.2026 r. o Rzeczniku Praw Obywatelskich i Rzeczniku Praw Multikont i Botów", date: "2026-07-19", status: "Obowiązujący", note: "Znowelizowany przez Kr. Dz. U. z 2026 r. poz. 68 (od 31.12.2026 r.); Znowelizowany przez Kr. Dz. U. z 2026 r. poz. 67 (od pierwszego posiedzenia nowego Senatu); Znowelizowany przez Kr. Dz. U. z 2026 r. poz. 58", pdfImg: "ustawa_pdf.png", docxImg: "ustawa_docx.png" },
     { pos: 32, title: "Ustawa z 31.05.2026 r. wprowadzająca Koronny Kodeks Cywilny i Koronny Kodeks Handlu Międzyregionalnego", date: "2026-05-31", status: "Obowiązujący", note: null, pdfImg: "ustawa_pdf.png", docxImg: "ustawa_docx.png" },
     { pos: 31, title: "Ustawa z 31.05.2026 r. Koronny Kodeks Handlu Międzyregionalnego", date: "2026-05-31", status: "Znowelizowany", note: "Znowelizowany przez Kr. Dz. U. z 2026 r. poz. 36", pdfImg: "ustawa_pdf.png", docxImg: "ustawa_docx.png" },
@@ -95,7 +99,7 @@ const kduDb = {
     { pos: 21, title: "Ustawa z 15.08.2025 r. o organizacji i trybie postępowania Senatu", date: "2025-08-15", status: "Znowelizowany", note: "Znowelizowany przez Kr. Dz. U. z 2026 r. poz. 8", pdfImg: "ustawa.png", docxImg: null },
     { pos: 20, title: "Dyrektywa wykonawcza Lorda Kanclerza z 21.07.2025 r. o utworzeniu Państwowego Ośrodka Hodowli Cebul w Kwiatogrodzie", date: "2025-07-21", status: "Akt utracił moc", note: "Uchylony na mocy art. 23 Kr. Dz. U z 2026 r. poz. 27", pdfImg: "dyrektywa.png", docxImg: null },
     { pos: 19, title: "Dekret z 08.06.2025 r. o Monitorze Krulewskim", date: "2025-06-08", status: "Akt utracił moc", note: "Uchylony na mocy art. 19 ust. 1 pkt 2 Kr. Dz. U. z 2026 r. poz. 50", pdfImg: "dekret.png", docxImg: null },
-    { pos: 18, title: "Dyrektywa Wykonawcza Rady Lordów z 22.05.2025 r. o nadaniu statusu gminy miejskiej gminom", date: "2025-05-22", status: "Obowiązujący", note: null, pdfImg: "dyrektywa.png", docxImg: null },
+    { pos: 18, title: "Dyrektywa Wykonawcza Rady Lordów z 22.05.2025 r. o nadaniu statusu gminy miejskiej gminom", date: "2025-05-22", status: "Obowiązujący", note: "Traci moc z dniem 02.01.2027 r. na mocy art. 25 Kr. Dz. U. z 2027 r. poz. 1", pdfImg: "dyrektywa.png", docxImg: null },
     { pos: 17, title: "Dekret z 28.03.2025 r. o dwustopniowym podziale terytorialnym Krulestwa Multikont", date: "2025-03-28", status: "Akt utracił moc", note: "Uchylony na mocy art. 3 pkt 9 Kr. Dz. U z 2026 r. poz. 2", pdfImg: "dekret.png", docxImg: null },
     { pos: 16, title: "Dekret z 26.03.2025 r. o prawie wyborczym", date: "2025-03-26", status: "Znowelizowany", note: "Znowelizowany przez Kr. Dz. U. z 2026 r. poz. 7", pdfImg: "dekret.png", docxImg: null },
     { pos: 15, title: "Ustawa z 25.03.2025 r. o samorządzie marchii", date: "2025-03-25", status: "Akt utracił moc", note: "Uchylony na mocy art. 5 pkt 10 Kr. Dz. U z 2026 r. poz. 1", pdfImg: "ustawa.png", docxImg: null },
@@ -163,7 +167,7 @@ const kduDb = {
     { pos: 17, title: "Ustawa z 27.02.2023 r. o religii i związkach wyznaniowych", date: "2023-02-27", status: "Akt utracił moc", note: null, pdfImg: "ustawa.png", docxImg: null },
     { pos: 16, title: "Traktat o DWZZM (I Traktat Tarkwinogrodzki) z 22.02.2023 r.", date: "2023-02-22", status: "Akt utracił moc", note: null, pdfImg: "dwzzm.png", docxImg: null },
     { pos: 15, title: "Ustawa z 01.02.2023 r. o Wysokim Trybunale", date: "2023-02-01", status: "Akt utracił moc", note: "Uchylony na mocy art. 5 pkt 1 Kr. Dz. U z 2026 r. poz. 1", pdfImg: "ustawa.png", docxImg: null },
-    { pos: 14, title: "Ustawa z 01.02.2023 r. o ustroju Stolicy Krulestwa", date: "2023-02-01", status: "Obowiązujący", note: null, pdfImg: "ustawa.png", docxImg: null },
+    { pos: 14, title: "Ustawa z 01.02.2023 r. o ustroju Stolicy Krulestwa", date: "2023-02-01", status: "Obowiązujący", note: "Traci moc z dniem 03.01.2027 r. na mocy art. 48 Kr. Dz. U. z 2027 r. poz. 2", pdfImg: "ustawa.png", docxImg: null },
     { pos: 13, title: "Ustawa z 01.02.2023 r. o siłach zbrojnych Krulestwa", date: "2023-02-01", status: "Akt utracił moc", note: null, pdfImg: "ustawa.png", docxImg: null },
     { pos: 12, title: "Ustawa z 01.02.2023 r. o siłach porządkowych Krulestwa", date: "2023-02-01", status: "Akt utracił moc", note: "Uchylony na mocy art. 29 ust. 2 Kr. Dz. U z 2026 r. poz. 39", pdfImg: "ustawa.png", docxImg: null },
     { pos: 11, title: "Ustawa z 01.02.2023 r. o Senacie Krulestwa", date: "2023-02-01", status: "Akt utracił moc", note: null, pdfImg: "ustawa.png", docxImg: null },
@@ -205,7 +209,7 @@ const kduDb = {
   ]
 };
 
-let currentTab = "2026";
+let currentTab = "2027";
 
 function renderTableHtml(items, yearLabel) {
   return `
@@ -350,5 +354,5 @@ function clearSearch() {
 
 window.addEventListener("DOMContentLoaded", () => {
   generateTabs();
-  loadTab('2026', document.querySelector('.tab-button'));
+  loadTab('2027', document.querySelector('.tab-button'));
 });
